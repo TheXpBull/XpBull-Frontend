@@ -1,13 +1,23 @@
-.button{
-  width: 100px ;
+
+.button:hover{
+  cursor: pointer;
+  background-color: #C04E00;
+}
+.button {width: 100px ;
   height: 35px;
   border-radius: 20px;
   border: none;
   color: white;
+  font-family: sans-serif;
   font-size: 15px;
   background-color: transparent;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
-.button:hover{
-  cursor: pointer;
-  background-color: #C04E00;
+
+.button.active {
+  font-weight: bold;
+  /* Add your active highlight color here */
 }

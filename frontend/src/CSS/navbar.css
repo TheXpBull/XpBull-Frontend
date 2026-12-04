@@ -1,3 +1,8 @@
 .navbar{
-  display: flex;
+  display: flex; 
+  justify-content: center; /* Centers the links horizontally */
+  gap: 20px;               /* Adds space between links */
+  list-style: none;        /* Removes default bullet points */
+  padding: 0;              /* Removes default left indentation */
+  margin: 0;
 }

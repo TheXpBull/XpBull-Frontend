@@ -1,31 +1,27 @@
 import Button from "./button";
 
-function Header (){
+function NavBar (){
 
   return(
     <>
       <div className="navbar">
-        <div className="logo">
-        <img src="#" alt="symbolLogo"></img>
-        <img src="#" alt="nameLogo"></img>
-      </div>
-      <div className="selectContent">
-        <Button buttonName="Home">
-          {/* <i class="fa-regular fa-house"></i> */}
-        </Button>
-        <Button buttonName="Explore"></Button>
-        <Button buttonName="Network"></Button>
-        <Button buttonName="Thoughts"></Button>
-      </div>
-      <div className="notification">
+        <div className="selectContent">
+          <Button buttonName="Home" to="/"/>
+            {/* <i class="fa-regular fa-house"></i> */}
+         
+          <Button buttonName="Explore"  to="/explore"/>
+          <Button buttonName="Network"  to="/network"/>
+          <Button buttonName="Thoughts"  to="/thoughts"/>
+        </div>
+        <div className="notification">
 
-      </div>
-      <div className="userProfile">
+        </div>
+        <div className="userProfile">
 
-      </div>
+        </div>
       </div>
     </>
   );
 }
 
-export default Header
+export default NavBar
