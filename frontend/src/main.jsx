@@ -4,6 +4,7 @@ import {BrowserRouter} from 'react-router'
 import App from './App.jsx'
 import './CSS/button.css'
 import './CSS/app.css'
+import './CSS/Home.css'
 import './CSS/navbar.css'
 // import './index.html'
 
